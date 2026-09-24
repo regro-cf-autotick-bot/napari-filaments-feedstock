@@ -1,13 +1,13 @@
 {% set name = "napari-filaments" %}
-{% set version = "0.3.0" %}
+{% set version = "0.5.2" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/napari_filaments-{{ version }}.tar.gz
-  sha256: 3b8a6c2f21efa7a24f760ba561e42ac06772a75f6e773f2cd89e723f4ac919ad
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/napari_filaments-{{ version }}.tar.gz
+  sha256: a6ce55cd4952952e69f1ffd14ffd3477db07ec6a4ade24e64957e86309624e65
 
 build:
   noarch: python
